@@ -1,5 +1,5 @@
 /* INO Journal service worker: works offline, updates itself when you are online. */
-const CACHE='inojournal-v1';
+const CACHE='inojournal-v2';
 const SHELL=['./','index.html','shim.js','journal-settings.js','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&/^inojournal/.test(k)).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

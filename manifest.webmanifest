@@ -1,18 +1,37 @@
 {
   "name": "INO Journal",
   "short_name": "INO Journal",
-  "description": "Write it down, one day at a time — a daily English journal.",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "description": "Write it down, one day at a time \u2014 a daily English journal.",
+  "id": "/myjournal/",
+  "start_url": "/myjournal/",
+  "scope": "/myjournal/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#FBF5F0",
   "theme_color": "#C8798B",
   "lang": "en",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "/myjournal/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/myjournal/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/myjournal/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": [
+    "lifestyle",
+    "productivity"
   ]
 }
